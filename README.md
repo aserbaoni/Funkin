@@ -26,7 +26,7 @@
 
 ![demo](https://i.ibb.co/p3VKSRJ/minimal-demo.png)
 
-# minimal
+# Funkin
 
 minimal can find query parameters for URL endpoints. If you don't get what that means, it's okay, read along.
 
